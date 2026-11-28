@@ -2,7 +2,6 @@
 
 | **Setting** | Enable bonus mission for X |
 |---|---|
-| **Rule parameter** | `objective.enabled` |
 | **Default** | Off |
 
 With the bonus mission, X can pick a secret intermediate goal in the play area during the round.

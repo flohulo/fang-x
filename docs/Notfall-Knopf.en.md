@@ -2,7 +2,6 @@
 
 | **Setting** | Emergency button for X: give up the game and share location |
 |---|---|
-| **Rule parameter** | `catch.xCanSurrender` |
 | **Default** | On |
 
 The emergency button is visible to X during the head start and the running round at the bottom of
@@ -37,7 +36,7 @@ location could be shared.
 ## Switching it off
 
 The host can switch off the emergency button in the [game settings](Spieleinstellungen.md). Then
-the server rejects giving up and the round continues.
+X cannot end the round with the emergency button.
 
 !!! tip ":material-shield-check: Recommended as a safety net"
     For rounds with children or in confusing terrain you should leave the button switched on.

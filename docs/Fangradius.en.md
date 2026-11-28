@@ -2,7 +2,6 @@
 
 | **Setting** | Catch radius (meters) |
 |---|---|
-| **Rule parameter** | `catch.radiusMeters` |
 | **Default** | 30 meters |
 
 The catch radius is the maximum GPS distance at which a catch attempt can succeed. For this the

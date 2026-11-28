@@ -2,7 +2,6 @@
 
 | **Setting** | Ping trick for X: fake or skip one reveal per round |
 |---|---|
-| **Rule parameter** | `reveal.xCanTrick` |
 | **Default** | On |
 
 With the ping trick, X can mislead the detectives once per round. There is **one shared allowance**:
@@ -29,8 +28,8 @@ trick is then not used up.
 ## Who is it for?
 
 The trick adds tension for groups that want to give X a few more options. If you want pure hiding
-without deception, turn it off in the [game settings](Spieleinstellungen.md). The server then
-rejects the trick.
+without deception, turn it off in the [game settings](Spieleinstellungen.md). The trick will then
+not be available during the round.
 
 !!! tip ":material-scale-balance: Balance"
     Combined with high jitter (see [Reveal radius](Sichtradius.md)) it becomes very hard for the

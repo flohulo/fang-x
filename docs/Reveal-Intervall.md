@@ -2,7 +2,6 @@
 
 | **Einstellung** | Reveal-Intervall (Minuten) |
 |---|---|
-| **Regelparameter** | `reveal.intervalMinutes` |
 | **Standardwert** | 3 Minuten |
 
 Das Reveal-Intervall bestimmt, wie oft der Aufenthaltsort von X automatisch an die Detektive
@@ -21,7 +20,6 @@ auslösen.
 
 | **Einstellung** | Erste Standortmeldung (Minuten) |
 |---|---|
-| **Regelparameter** | `reveal.firstRevealAfterMinutes` |
 | **Standardwert** | 0 Minuten (sofort nach dem Vorsprung) |
 
 Die erste Standortmeldung folgt nach dem Ende des Vorsprungs. Mit einem Wert von **0** wird X
@@ -32,11 +30,9 @@ Anhaltspunkt haben. Ein früher erster Ping bringt die Jagd schneller in Gang.
 
 ## Live-Standort in den letzten Minuten
 
-Mit der Regel `reveal.liveLocationFinalMinutes` sehen die Detektive X in den letzten Spielminuten
-dauerhaft live auf der Karte, zusätzlich zu den regulären Sichtungen. Der Wert gibt die Minuten vor
-Spielende an; **0** schaltet die Funktion aus (Standard). X bekommt einen Hinweis, sobald sein
-Standort geteilt wird. In der Lobby findest du die Einstellung unter "X live sichtbar in den
-letzten Minuten".
+Wenn der Host **X in den letzten Minuten live sichtbar** einschaltet, sehen die Detektive X in
+dieser Zeit dauerhaft auf der Karte, zusätzlich zu den regulären Sichtungen. X wird informiert,
+sobald der eigene Standort geteilt wird.
 
 ## Ping-Verlauf für X
 

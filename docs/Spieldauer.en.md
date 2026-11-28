@@ -2,7 +2,6 @@
 
 | **Setting** | Game duration (minutes) |
 |---|---|
-| **Rule parameter** | `game.durationMinutes` |
 | **Default** | 30 minutes |
 
 The game duration is the length of the actual round. It begins after the countdown and X's head

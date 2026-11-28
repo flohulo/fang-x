@@ -2,7 +2,6 @@
 
 | **Einstellung** | Ping-Trick für X: einmal pro Runde eine Sichtung fälschen oder überspringen |
 |---|---|
-| **Regelparameter** | `reveal.xCanTrick` |
 | **Standardwert** | An |
 
 Mit dem Ping-Trick kann X einmal pro Runde die Detektive in die Irre führen. Es gibt **ein
@@ -30,7 +29,7 @@ Bescheid. Der Trick ist dann nicht verbraucht.
 
 Der Trick ist ein Spannungselement für Gruppen, die X etwas mehr Möglichkeiten geben wollen. Wer ein
 reines Verstecken ohne Täuschung möchte, schaltet ihn in den [Spieleinstellungen](Spieleinstellungen.md)
-aus. Dann lehnt der Server den Trick ab.
+aus. Dann steht der Trick in der Runde nicht zur Verfügung.
 
 !!! tip ":material-scale-balance: Gleichgewicht"
     Zusammen mit einem hohen Jitter (siehe [Sichtradius](Sichtradius.md)) wird es für Detektive sehr

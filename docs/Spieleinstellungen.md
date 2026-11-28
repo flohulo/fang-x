@@ -5,8 +5,8 @@ und werden sofort an alle Spielenden übertragen. Während der Runde lassen sich
 mehr ändern.
 
 Unter **Name der Einstellungen** vergibt der Host einen Namen für die Runde, zum Beispiel
-„Samstagsrunde“. Der Name erscheint im Dateinamen, wenn die Einstellungen nach dem Spiel als
-JSON-Datei exportiert werden.
+„Samstagsrunde“. Der Name erscheint im Dateinamen, wenn du die Einstellungen nach dem Spiel
+speicherst.
 
 Zahlenfelder lassen sich frei leeren und neu eintippen. Gültige Werte werden sofort übernommen.
 Verlässt du das Feld mit einem zu großen oder zu kleinen Wert, setzt Fang X ihn in den erlaubten

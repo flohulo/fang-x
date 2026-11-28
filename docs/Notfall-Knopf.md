@@ -2,7 +2,6 @@
 
 | **Einstellung** | Notfall-Knopf für X: Spiel aufgeben und Standort teilen |
 |---|---|
-| **Regelparameter** | `catch.xCanSurrender` |
 | **Standardwert** | An |
 
 Der Notfall-Knopf ist für X während des Vorsprungs und der laufenden Runde unten in der
@@ -37,7 +36,7 @@ Standort geteilt werden konnte.
 ## Abschalten
 
 Der Host kann den Notfall-Knopf in den [Spieleinstellungen](Spieleinstellungen.md) ausschalten.
-Dann wird ein Aufgeben vom Server abgelehnt und die Runde läuft weiter.
+Dann kann X die Runde nicht über den Notfall-Knopf beenden.
 
 !!! tip ":material-shield-check: Als Sicherheitsnetz empfohlen"
     Für Runden mit Kindern oder unübersichtlichem Gelände solltest du den Knopf eingeschaltet

@@ -16,11 +16,3 @@ setting.
 Only the stars, your text, your role in the round (X or detective) and the time are stored. Your
 name, the game code, your IP address and locations are **not** stored. Please do not put personal
 data in the text.
-
-## For operators
-
-Every piece of feedback is sent to GlitchTip as an event, in the same project as the error reports
-(secret `GLITCHTIP_DSN`). Look for the tag `kind = round-feedback`; events carry the tags `rating`
-(1 to 5) and `role`, and the text is under "Additional Data" as `reason`. Feedback with the same
-star rating is grouped into one issue, so GlitchTip counts them there. Without `GLITCHTIP_DSN`,
-the app does not show the feedback section at all. Sending is limited per IP address (10 per minute).

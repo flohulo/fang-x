@@ -2,7 +2,6 @@
 
 | **Einstellung** | Spielgebiet (Radius, Meter) |
 |---|---|
-| **Regelparameter** | `map.playAreaRadiusMeters` |
 | **Standardwert** | 700 Meter |
 
 Das Spielgebiet ist standardmäßig ein Kreis um den gemeinsamen Startpunkt. Sein Radius bestimmt,

@@ -55,7 +55,7 @@ your location. Without GPS you can try out the game in **simulation mode** on th
 ## End of the game
 
 The round ends when X is caught, the game duration runs out or X gives up. Afterwards the app
-shows the result and you can export the round's settings as a JSON file.
+shows the result. If you like, you can save the settings as a file for a future round.
 
 ## Safety and emergencies
 

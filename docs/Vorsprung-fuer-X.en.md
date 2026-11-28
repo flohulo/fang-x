@@ -2,7 +2,6 @@
 
 | **Setting** | Head start (minutes) |
 |---|---|
-| **Rule parameter** | `game.headStartMinutes` |
 | **Default** | 2 minutes |
 
 The head start is the time X gets alone after the start. This lets X gain distance and think of a

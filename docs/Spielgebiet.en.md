@@ -2,7 +2,6 @@
 
 | **Setting** | Play area (radius, meters) |
 |---|---|
-| **Rule parameter** | `map.playAreaRadiusMeters` |
 | **Default** | 700 meters |
 
 By default the play area is a circle around the shared starting point. Its radius determines how

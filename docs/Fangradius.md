@@ -2,11 +2,10 @@
 
 | **Einstellung** | Fangradius (Meter) |
 |---|---|
-| **Regelparameter** | `catch.radiusMeters` |
 | **Standardwert** | 30 Meter |
 
-Der Fangradius ist der maximale GPS-Abstand, bei dem ein Fangversuch erfolgreich sein kann. Der
-Server vergleicht dazu die zuletzt gemeldeten Standorte von X und den Detektiven.
+Der Fangradius ist der maximale GPS-Abstand, bei dem ein Fangversuch erfolgreich sein kann. Fang X
+vergleicht dazu die zuletzt übermittelten Standorte von X und den Detektiven.
 
 ## Welchen Wert sollte ich wählen?
 

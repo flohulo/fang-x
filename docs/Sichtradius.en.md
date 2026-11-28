@@ -2,7 +2,6 @@
 
 | **Setting** | Reveal radius (meters) |
 |---|---|
-| **Rule parameter** | `reveal.revealRadiusMeters` |
 | **Default** | 5 meters |
 
 The reveal radius determines how precisely the detectives see a regular reveal of X on the map.

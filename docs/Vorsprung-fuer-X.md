@@ -2,7 +2,6 @@
 
 | **Einstellung** | Vorsprung (Minuten) |
 |---|---|
-| **Regelparameter** | `game.headStartMinutes` |
 | **Standardwert** | 2 Minuten |
 
 Der Vorsprung ist die Zeit, die X nach dem Start allein erhält. So kann X Abstand gewinnen und

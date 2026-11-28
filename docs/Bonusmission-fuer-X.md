@@ -2,7 +2,6 @@
 
 | **Einstellung** | Bonusmission für X aktivieren |
 |---|---|
-| **Regelparameter** | `objective.enabled` |
 | **Standardwert** | Aus |
 
 Mit der Bonusmission kann X während der Runde ein geheimes Zwischenziel im Spielgebiet wählen.

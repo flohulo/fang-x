@@ -2,7 +2,6 @@
 
 | **Einstellung** | Sichtradius (Meter) |
 |---|---|
-| **Regelparameter** | `reveal.revealRadiusMeters` |
 | **Standardwert** | 5 Meter |
 
 Der Sichtradius legt fest, wie genau die Detektive eine reguläre Sichtung von X auf der Karte
