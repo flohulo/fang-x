@@ -105,8 +105,8 @@ laden** öffnet sich automatisch der Versionsverlauf (Changelog) mit den Neuerun
 aufgenommen. Den Versionsverlauf findest du auch im Menü und über die Versionsnummer auf der
 Startseite. Dort siehst du die letzten fünf Versionen.
 
-## Status und Neuigkeiten
+## Server-Status
 
 Ob der Server gerade läuft, ob eine Störung bekannt ist und was es Neues gibt, siehst du auf der
 [Statusseite](https://flohulo.github.io/fang-x-status/). Du findest sie auch im Menü unter
-**Hilfe > Status und Neuigkeiten**.
+**Hilfe > Server-Status**.
