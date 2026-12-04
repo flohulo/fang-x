@@ -77,8 +77,7 @@ export const SETTINGS_IMPORT_MAX_BYTES = 200_000;
 export type SettingsImportError = "tooLarge" | "invalid" | "foreign";
 
 export type SettingsImportResult =
-  | { ok: true; ruleset: Ruleset }
-  | { ok: false; error: SettingsImportError };
+  { ok: true; ruleset: Ruleset } | { ok: false; error: SettingsImportError };
 
 /**
  * Liest eine Exportdatei ein. Das Regelwerk läuft durch mergeRuleset, ungültige Werte
