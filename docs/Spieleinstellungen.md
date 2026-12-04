@@ -8,6 +8,11 @@ Unter **Name der Einstellungen** vergibt der Host einen Namen für die Runde, zu
 „Samstagsrunde“. Der Name erscheint im Dateinamen, wenn du die Einstellungen nach dem Spiel
 speicherst.
 
+Mit **Einstellungen aus Datei importieren** lädt der Host eine Datei, die er zuvor nach einem Spiel
+exportiert hat. Die Einstellungen der Vorbereitung werden dabei ersetzt, werden aber wie bei jeder
+Änderung sofort an alle übertragen. Ungültige Werte setzt Fang X in den erlaubten Bereich. Der
+Startpunkt steckt nicht in der Datei und bleibt deshalb unverändert.
+
 Zahlenfelder lassen sich frei leeren und neu eintippen. Gültige Werte werden sofort übernommen.
 Verlässt du das Feld mit einem zu großen oder zu kleinen Wert, setzt Fang X ihn in den erlaubten
 Bereich. Mit den Tasten **−** und **+** neben dem Feld änderst du den Wert schrittweise.

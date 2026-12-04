@@ -7,10 +7,11 @@ import { useLocationPermission } from "../lib/useLocationPermission";
 import { useMicrophonePermission } from "../lib/useMicrophonePermission";
 import type { Ruleset, XSeesDetectives } from "@fang-x/shared";
 import { DEFAULT_RULESET, RULESET_LIMITS, evaluatePreGameChecks } from "@fang-x/shared";
-import { type ReactNode, useEffect, useState } from "react";
+import { type ChangeEvent, type ReactNode, useEffect, useRef, useState } from "react";
 import { Trans, useTranslation } from "react-i18next";
 import { docsUrl } from "../lib/docs";
 import { inviteUrl } from "../lib/invite";
+import { SETTINGS_IMPORT_MAX_BYTES, parseSettingsImport } from "../lib/settingsExport";
 import type { PlayerView } from "../lib/useGame";
 
 interface LobbyScreenProps {
@@ -49,6 +50,8 @@ export function LobbyScreen({
   const [startLocationError, setStartLocationError] = useState<string | null>(null);
   const [drawingArea, setDrawingArea] = useState(false);
   const [confirmingStart, setConfirmingStart] = useState(false);
+  const [importMessage, setImportMessage] = useState<{ ok: boolean; text: string } | null>(null);
+  const importInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     if (!activeInfoKey) return;
@@ -79,6 +82,31 @@ export function LobbyScreen({
     const updated = { ...localRuleset, [key]: { ...current, ...updates } };
     setLocalRuleset(updated);
     if (youAreHost) onConfigure(updated);
+  };
+
+  const handleImportFile = async (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    event.target.value = "";
+    if (!file) return;
+    if (file.size > SETTINGS_IMPORT_MAX_BYTES) {
+      setImportMessage({ ok: false, text: t("lobby.importError.tooLarge") });
+      return;
+    }
+    let text: string;
+    try {
+      text = await file.text();
+    } catch {
+      setImportMessage({ ok: false, text: t("lobby.importError.invalid") });
+      return;
+    }
+    const result = parseSettingsImport(text, localRuleset);
+    if (!result.ok) {
+      setImportMessage({ ok: false, text: t(`lobby.importError.${result.error}`) });
+      return;
+    }
+    setLocalRuleset(result.ruleset);
+    if (youAreHost) onConfigure(result.ruleset);
+    setImportMessage({ ok: true, text: t("lobby.importDone") });
   };
 
   const setStartLocation = () => {
@@ -296,6 +324,32 @@ export function LobbyScreen({
               onChange={(event) => handleConfigure({ name: event.target.value })}
             />
             <p className="config-hint">{t("lobby.rulesetNameHint")}</p>
+          </div>
+          <div className="config-field">
+            <input
+              ref={importInputRef}
+              type="file"
+              accept="application/json,.json"
+              hidden
+              onChange={(event) => void handleImportFile(event)}
+            />
+            <button
+              className="secondary"
+              type="button"
+              onClick={() => importInputRef.current?.click()}
+            >
+              {t("lobby.importSettings")}
+            </button>
+            <p className="config-hint">{t("lobby.importHint")}</p>
+            {importMessage && (
+              <p
+                className="config-hint"
+                role={importMessage.ok ? "status" : "alert"}
+                style={importMessage.ok ? undefined : { color: "var(--danger, #ef4444)" }}
+              >
+                {importMessage.text}
+              </p>
+            )}
           </div>
           <div className="optional-game-settings">
             <p>{t("lobby.rolesFromLobby")}</p>

@@ -6,6 +6,11 @@ all players immediately. The rules can no longer be changed during the round.
 Under **Name of the settings** the host gives the round a name, for example "Saturday round".
 The name appears in the file name when you save the settings after the game.
 
+With **Import settings from file** the host loads a file exported after an earlier game. It
+replaces the settings of the setup and, like any change, is sent to all players immediately.
+Fang X sets invalid values to the allowed range. The starting point is not part of the file and
+stays unchanged.
+
 Number fields can be cleared and retyped freely. Valid values are applied immediately. If you
 leave a field with a value that is too large or too small, Fang X sets it to the allowed range.
 The **−** and **+** buttons next to a field change the value step by step.

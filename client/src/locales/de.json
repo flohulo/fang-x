@@ -151,6 +151,14 @@
     "rulesetName": "Name der Einstellungen",
     "rulesetNamePlaceholder": "z. B. Samstagsrunde",
     "rulesetNameHint": "Erscheint im Dateinamen des Exports nach dem Spiel.",
+    "importSettings": "Einstellungen aus Datei importieren",
+    "importHint": "Lädt eine zuvor exportierte Datei und ersetzt die aktuellen Einstellungen. Der Startpunkt bleibt erhalten.",
+    "importDone": "Einstellungen importiert ✓",
+    "importError": {
+      "tooLarge": "Die Datei ist zu groß für eine Einstellungsdatei.",
+      "invalid": "Die Datei konnte nicht gelesen werden.",
+      "foreign": "Das ist keine Einstellungsdatei von Fang X."
+    },
     "rolesFromLobby": "Die Rollen ergeben sich direkt aus den Mitspielern in der Lobby.",
     "detectivesWait": "Detektive warten während des Vorsprungs und senden keinen Standort",
     "detectivesShareLive": "Detektive teilen während des Spiels gegenseitig ihren Live-Standort",

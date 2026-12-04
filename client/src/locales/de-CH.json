@@ -131,6 +131,14 @@
     "rulesetName": "Name vo de Istelige",
     "rulesetNamePlaceholder": "z. B. Samschtigrundi",
     "rulesetNameHint": "Erschiint im Dateiname vom Export nach em Spiel.",
+    "importSettings": "Istelige us Datei importiere",
+    "importHint": "Lädt e vorher exportierti Datei und ersetzt die aktuelle Istelige. De Startpunkt blibt erhalte.",
+    "importDone": "Istelige importiert ✓",
+    "importError": {
+      "tooLarge": "D Datei isch z gross für e Istelige-Datei.",
+      "invalid": "D Datei het nöd chöne gläse werde.",
+      "foreign": "Das isch kei Istelige-Datei vo Fang X."
+    },
     "rolesFromLobby": "D Rolle ergäbed sich diräkt us de Mitspieler i de Lobby.",
     "detectivesWait": "Detektivä warted während em Vorsprung und sändet kei Standort",
     "detectivesShareLive": "Detektivä teiled während em Spiel gägesiitig ihre Live-Standort",

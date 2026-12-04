@@ -1,7 +1,7 @@
-// Export der Spieleinstellungen einer Runde als JSON-Datei.
+// Export und Import der Spieleinstellungen einer Runde als JSON-Datei.
 // Der Startpunkt ist eine Ortskoordinate und gehört nicht in eine teilbare Datei.
 
-import type { Ruleset } from "@fang-x/shared";
+import { mergeRuleset, type Ruleset } from "@fang-x/shared";
 
 export interface SettingsExport {
   app: "Fang X";
@@ -69,4 +69,39 @@ export function downloadSettingsExport(file: SettingsExport, fileName: string): 
   link.click();
   link.remove();
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+/** Größer als jede echte Exportdatei; schützt vor versehentlich gewählten Riesendateien. */
+export const SETTINGS_IMPORT_MAX_BYTES = 200_000;
+
+export type SettingsImportError = "tooLarge" | "invalid" | "foreign";
+
+export type SettingsImportResult =
+  | { ok: true; ruleset: Ruleset }
+  | { ok: false; error: SettingsImportError };
+
+/**
+ * Liest eine Exportdatei ein. Das Regelwerk läuft durch mergeRuleset, ungültige Werte
+ * werden also geklemmt oder durch Standardwerte ersetzt. Weil der Export den Startpunkt
+ * entfernt, bleibt der Startpunkt der laufenden Vorbereitung erhalten.
+ */
+export function parseSettingsImport(text: string, current: Ruleset): SettingsImportResult {
+  if (text.length > SETTINGS_IMPORT_MAX_BYTES) return { ok: false, error: "tooLarge" };
+  let data: unknown;
+  try {
+    data = JSON.parse(text);
+  } catch {
+    return { ok: false, error: "invalid" };
+  }
+  if (!data || typeof data !== "object") return { ok: false, error: "invalid" };
+  const file = data as Partial<SettingsExport>;
+  if (file.app !== "Fang X" || file.kind !== "game-settings") {
+    return { ok: false, error: "foreign" };
+  }
+  if (!file.ruleset || typeof file.ruleset !== "object") return { ok: false, error: "invalid" };
+  const merged = mergeRuleset(file.ruleset);
+  return {
+    ok: true,
+    ruleset: { ...merged, map: { ...merged.map, startLocation: current.map.startLocation } },
+  };
 }
