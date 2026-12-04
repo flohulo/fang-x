@@ -151,6 +151,14 @@
     "rulesetName": "Name of the settings",
     "rulesetNamePlaceholder": "e.g. Saturday round",
     "rulesetNameHint": "Appears in the file name of the export after the game.",
+    "importSettings": "Import settings from file",
+    "importHint": "Loads a previously exported file and replaces the current settings. The starting point is kept.",
+    "importDone": "Settings imported ✓",
+    "importError": {
+      "tooLarge": "The file is too large for a settings file.",
+      "invalid": "The file could not be read.",
+      "foreign": "This is not a Fang X settings file."
+    },
     "rolesFromLobby": "Roles follow directly from the players in the lobby.",
     "detectivesWait": "Detectives wait during the head start and do not send a location",
     "detectivesShareLive": "Detectives share their live location with each other during the game",
