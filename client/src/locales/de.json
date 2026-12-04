@@ -17,9 +17,8 @@
     "moreLinks": "Weitere Seiten",
     "docs": "Handbuch",
     "website": "Webseite",
-    "status": "Status und Neuigkeiten",
+    "status": "Server-Status",
     "changelog": "Changelog",
-    "contributors": "Mitarbeiter",
     "privacy": "Datenschutz",
     "imprint": "Impressum",
     "translate": "Bei der Übersetzung helfen",
@@ -92,13 +91,6 @@
     },
     "privacyNote": "Dein Standort wird nur während eines aktiven Spiels an Mitspieler übertragen. Es werden keine Konten, E-Mails oder Standortverläufe gespeichert.",
     "version": "Version {{version}}"
-  },
-  "contributors": {
-    "title": "Mitarbeiter",
-    "intro": "Menschen, die an Fang X mitgearbeitet haben. Die Liste stammt von GitHub und wird mit der App ausgeliefert.",
-    "empty": "Noch keine Einträge vorhanden.",
-    "count": "{{count}} Beiträge",
-    "github": "Auf GitHub ansehen"
   },
   "chat": {
     "title": "Chat",

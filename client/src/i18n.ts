@@ -62,9 +62,24 @@ function applyDocumentLanguage(language: string) {
   document.documentElement.lang = language;
 }
 
+// Browsersprache wie de-CH führt nicht von selbst zu Schweizerdeutsch: Die Mundart-Übersetzung
+// gibt es nur, wenn man sie im Sprachwähler ausdrücklich auswählt (dann steht sie in localStorage).
+const languageDetector = new LanguageDetector();
+languageDetector.addDetector({
+  name: "navigatorStandard",
+  lookup() {
+    const found: string[] = [];
+    for (const lang of navigator.languages ?? [navigator.language]) {
+      if (!lang) continue;
+      found.push(lang.toLowerCase().startsWith("de-") ? "de" : lang);
+    }
+    return found.length > 0 ? found : undefined;
+  },
+});
+
 export const i18nReady = i18n
   .use(lazyBackend)
-  .use(LanguageDetector)
+  .use(languageDetector)
   .use(initReactI18next)
   .init({
     supportedLngs: SUPPORTED_LANGUAGES,
@@ -80,7 +95,7 @@ export const i18nReady = i18n
     defaultNS: "translation",
     interpolation: { escapeValue: false },
     detection: {
-      order: ["localStorage", "navigator"],
+      order: ["localStorage", "navigatorStandard"],
       lookupLocalStorage: LANGUAGE_STORAGE_KEY,
       caches: ["localStorage"],
     },

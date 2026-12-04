@@ -17,7 +17,6 @@
     "moreLinks": "witeri site",
     "docs": "Handbuech",
     "changelog": "Änderigsverlauf",
-    "contributors": "Mitarbeiter",
     "privacy": "Datäschutz",
     "imprint": "Imprässum",
     "translate": "Bi de Übersetzig hälfe",
@@ -90,13 +89,6 @@
     },
     "privacyNote": "Din Standort wird nur während eme aktive Spiel a d Mitspieler übertreit. Es werded kei Konte, E-Mails oder Standortverläuf gspeicheret.",
     "version": "Version {{version}}"
-  },
-  "contributors": {
-    "title": "Mitarbeiter",
-    "intro": "Lüt, wo a Fang X mitgholfe händ. D Liste chunt vo GitHub und wird mit de App uusgliferet.",
-    "empty": "Na kei Iiträg vorhande.",
-    "count": "{{count}} Biiträg",
-    "github": "Uf GitHub aaluege"
   },
   "chat": {
     "title": "Chat",

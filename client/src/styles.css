@@ -3013,14 +3013,6 @@ button.feedback-star-on {
   background: rgba(56, 189, 248, 0.24);
 }
 
-.contributors-list {
-  display: grid;
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
 /* Spielfeld auf der Karte einzeichnen (Lobby). */
 .area-editor {
   position: fixed;

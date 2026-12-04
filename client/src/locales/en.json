@@ -17,9 +17,8 @@
     "moreLinks": "More pages",
     "docs": "Manual",
     "website": "Website",
-    "status": "Status and news",
+    "status": "Server status",
     "changelog": "Changelog",
-    "contributors": "Contributors",
     "privacy": "Privacy",
     "imprint": "Legal notice",
     "translate": "Help translate",
@@ -92,13 +91,6 @@
     },
     "privacyNote": "Your location is only sent to other players during an active game. No accounts, emails or location histories are stored.",
     "version": "Version {{version}}"
-  },
-  "contributors": {
-    "title": "Contributors",
-    "intro": "People who have contributed to Fang X. The list comes from GitHub and ships with the app.",
-    "empty": "No entries yet.",
-    "count": "{{count}} contributions",
-    "github": "View on GitHub"
   },
   "chat": {
     "title": "Chat",
