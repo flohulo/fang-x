@@ -158,15 +158,19 @@ function Impressum({ copied, onCopyEmail }: { copied: boolean; onCopyEmail: () =
           <h2>Art und Umfang des Angebots</h2>
         </div>
         <p>
-          Fang X ist ein kostenloses, werbefreies und nicht-kommerzielles Open-Source-Browser-Spiel
+          Fang X ist ein kostenloses*, werbefreies und nicht-kommerzielles Open-Source-Browser-Spiel
           für Gruppen im Freien.
         </p>
         <div className="legal-chips">
-          <span className="legal-chip">100% Kostenlos</span>
+          <span className="legal-chip">100% Kostenlos*</span>
           <span className="legal-chip">Werbefrei</span>
           <span className="legal-chip">Kein Tracking</span>
           <span className="legal-chip">Keine Benutzerkonten</span>
         </div>
+        <p>
+          * Fang X selbst kostet nichts. Du brauchst aber während der ganzen Runde durchgängig eine
+          Internetverbindung; dabei können Kosten für mobile Daten anfallen.
+        </p>
       </section>
 
       <section className="legal-section">

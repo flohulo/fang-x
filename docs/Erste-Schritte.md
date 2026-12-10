@@ -13,10 +13,19 @@ daran. Ist der Standortzugriff blockiert, zeigt die App eine Anleitung, wie du i
 Einstellungen wieder freigibst. In der Lobby kann der Host das Spiel erst starten, wenn der
 Standort erlaubt ist; zum Ausprobieren gibt es **Ohne Standort fortfahren (Simulationsmodus)**.
 
+## Internetverbindung und Kosten
+
+Fang X ist kostenlos*, braucht aber während der ganzen Runde durchgängig eine Internetverbindung:
+Standorte, Hinweise, Chat und Sprechfunk laufen über den Server. Bricht die Verbindung ab, hält
+die App deinen Platz kurz frei und verbindet neu, sobald wieder Netz da ist.
+
+\* Fang X selbst kostet nichts. Unterwegs verbrauchst du aber mobile Daten, wofür dein Anbieter
+Kosten berechnen kann. Prüfe vorher dein Datenvolumen oder nutze ein WLAN.
+
 ## Checkliste vor dem Spiel
 
 In der Lobby zeigt eine Checkliste jeder Person, ob das Gerät bereit ist: Standortfreigabe,
-Alarm und Benachrichtigungen, Installation als App sowie ein Hinweis auf Akku und
+Alarm und Benachrichtigungen, Installation als App sowie Hinweise auf die nötige Internetverbindung, Akku und
 Bildschirm-Sperre. Dazu warnt sie vor Problemen bei Gruppe und Einstellungen, zum Beispiel
 getrennten Mitspielenden, fehlendem Detektiv, sehr kleinem oder sehr großem Spielgebiet und
 fehlendem Vorsprung. Gibt es Warnungen, fragt die App den Host beim Start noch einmal nach;

@@ -276,6 +276,8 @@
       "install": "App auf dem Startbildschirm installiert",
       "installHint": "Installiert läuft die App stabiler im Hintergrund.",
       "installHintIos": "Tippe auf das Teilen-Symbol und dann auf Zum Home-Bildschirm.",
+      "internet": "Durchgehend Internet nötig",
+      "internetHint": "Fang X braucht während der ganzen Runde eine Internetverbindung. Dabei können Kosten für mobile Daten anfallen.",
       "screen": "Akku geladen, Bildschirm-Sperre großzügig eingestellt",
       "screenHint": "GPS und Bildschirm verbrauchen während der Runde viel Strom.",
       "status": {

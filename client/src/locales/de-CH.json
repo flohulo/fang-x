@@ -245,6 +245,8 @@
       "install": "App uf em Startbildschirm installiert",
       "installHint": "Installiert louft d App stabiler im Hintergrund.",
       "installHintIos": "Tipp uf s Teile-Symbol und denn uf Zum Home-Bildschirm.",
+      "internet": "Durchgehend Internet nötig",
+      "internetHint": "Fang X bruucht während dr ganze Rundi e Internetverbindig. Dadbi chönd Chöschte für mobili Date entstah.",
       "screen": "Akku glade, Bildschirm-Sperre grosszügig igstellt",
       "screenHint": "GPS und Bildschirm brüchte während dr Rundi viel Strom.",
       "status": {
