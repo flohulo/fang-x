@@ -1,14 +1,5 @@
 # Getting started
 
-## Internet connection and costs
-
-Fang X is free of charge*, but it needs an internet connection throughout the whole round:
-locations, hints, chat and voice radio all go through the server. If the connection drops, the
-app holds your spot for a short time and reconnects as soon as there is signal again.
-
-\* Fang X itself costs nothing. On the go you use mobile data, though, and your provider may
-charge for it. Check your data allowance beforehand or use Wi-Fi.
-
 ## Pre-game checklist
 
 In the lobby a checklist shows everyone whether their device is ready: location access,
@@ -17,6 +8,8 @@ lock. It also warns about problems with the group and settings, for example disc
 players, no detective, a very small or very large play area, and no head start. If there are
 warnings, the app asks the host to confirm when starting; without an X the game still cannot
 be started.
+
+Fang X needs internet throughout the round. Mobile data costs may apply on the go.
 
 ## Creating a game
 
