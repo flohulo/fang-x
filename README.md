@@ -1,7 +1,7 @@
 <h1 align="center">Fang X</h1>
 
 <p align="center">
-  <strong>Ein GPS-Fangspiel für draussen – kostenlos, werbefrei und Open Source.</strong>
+  <strong>Ein GPS-Fangspiel für draussen – kostenlos*, werbefrei und Open Source.</strong>
 </p>
 
 <p align="center">
@@ -13,6 +13,11 @@
   <a href="https://fang-x.freizeit.workers.dev/">Jetzt spielen</a> ·
   <a href="https://flohulo.github.io/fang-x/handbuch/">Handbuch</a> ·
   <a href="https://flohulo.github.io/fang-x-status/">Status</a>
+</p>
+
+<p align="center">
+  <sub>* Fang X selbst kostet nichts. Du brauchst aber während der ganzen Runde durchgängig eine
+  Internetverbindung; dabei können Kosten für mobile Daten anfallen.</sub>
 </p>
 
 ---

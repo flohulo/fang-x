@@ -16,11 +16,13 @@ Standort erlaubt ist; zum Ausprobieren gibt es **Ohne Standort fortfahren (Simul
 ## Checkliste vor dem Spiel
 
 In der Lobby zeigt eine Checkliste jeder Person, ob das Gerät bereit ist: Standortfreigabe,
-Alarm und Benachrichtigungen, Installation als App sowie ein Hinweis auf Akku und
+Alarm und Benachrichtigungen, Installation als App sowie Hinweise auf die nötige Internetverbindung, Akku und
 Bildschirm-Sperre. Dazu warnt sie vor Problemen bei Gruppe und Einstellungen, zum Beispiel
 getrennten Mitspielenden, fehlendem Detektiv, sehr kleinem oder sehr großem Spielgebiet und
 fehlendem Vorsprung. Gibt es Warnungen, fragt die App den Host beim Start noch einmal nach;
 ohne X lässt sich das Spiel weiterhin nicht starten.
+
+Fang X braucht während der Runde durchgehend Internet. Unterwegs können dafür Kosten für mobile Daten anfallen.
 
 ## Spiel erstellen
 

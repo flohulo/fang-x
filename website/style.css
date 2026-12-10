@@ -429,3 +429,9 @@ footer .fl {
     padding: 52px 0;
   }
 }
+
+.note {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}

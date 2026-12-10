@@ -109,6 +109,12 @@ export function PreGameChecklist({
         : t(isIos() ? "lobby.checklist.installHintIos" : "lobby.checklist.installHint"),
     },
     {
+      id: "internet",
+      status: "info",
+      label: t("lobby.checklist.internet"),
+      hint: t("lobby.checklist.internetHint"),
+    },
+    {
       id: "screen",
       status: "info",
       label: t("lobby.checklist.screen"),

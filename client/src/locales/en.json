@@ -276,6 +276,8 @@
       "install": "App installed on the home screen",
       "installHint": "Installed, the app runs more reliably in the background.",
       "installHintIos": "Tap the share icon, then Add to Home Screen.",
+      "internet": "Internet needed throughout",
+      "internetHint": "Fang X needs an internet connection during the whole round. Mobile data costs may apply.",
       "screen": "Battery charged, screen lock set generously",
       "screenHint": "GPS and screen use a lot of power during a round.",
       "status": {
