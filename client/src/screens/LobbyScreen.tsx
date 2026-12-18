@@ -26,6 +26,11 @@ interface LobbyScreenProps {
   onLeave: () => void;
 }
 
+/** Schlüssel des Regelsatzes, hinter denen ein verschachteltes Objekt liegt. */
+type NestedRulesetKey = {
+  [K in keyof Ruleset]: Ruleset[K] extends object ? K : never;
+}[keyof Ruleset];
+
 export function LobbyScreen({
   code,
   players,
@@ -77,8 +82,8 @@ export function LobbyScreen({
     if (youAreHost) onConfigure(updated);
   };
 
-  const updateNested = (key: string, updates: Record<string, unknown>) => {
-    const current = (localRuleset as any)[key] ?? {};
+  const updateNested = <K extends NestedRulesetKey>(key: K, updates: Partial<Ruleset[K]>) => {
+    const current = localRuleset[key] ?? {};
     const updated = { ...localRuleset, [key]: { ...current, ...updates } };
     setLocalRuleset(updated);
     if (youAreHost) onConfigure(updated);
